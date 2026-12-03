@@ -37,8 +37,8 @@ begin
    -- Different_Phong_Spheres1;
    -- Different_Phong_Spheres2;
    -- Different_Phong_Spheres3;
-   -- Different_Phong_Spheres4;
-   Unclipped_Spheres;
+   Different_Phong_Spheres4;
+   -- Unclipped_Spheres;
    -- CSG_Test;
    -- CSG_Test2;
    -- Transparency_Test2;

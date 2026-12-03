@@ -108,7 +108,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Triangle_Test");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/Triangle_Test.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\Triangle_Test.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -144,7 +144,7 @@ package body Build_Functions is
       Smp_Ptr.Put;
 
       Mtr := Construct_Rotate_Z(0.5);
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/Triangle_Test_05.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\Triangle_Test_05.ppm");
 
       -- 1st red triangle
       Amb_Spec  := Construct_RGB_Spectrum (1.0, 0.0, 0.0);
@@ -371,7 +371,7 @@ package body Build_Functions is
       Set_Background_Color (Construct_RGB_Spectrum (0.6, 0.6, 0.8));
 
       Set_Name ("Transparency Test");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/transparency_test2-weight-0.00000001.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\transparency_test2-weight-0.00000001.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -455,7 +455,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Transparency Test Scene");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/transparency_test.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\transparency_test.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -521,7 +521,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Phong_Balls_Power");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/Phong_Balls_Power.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\Phong_Balls_Power.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -587,7 +587,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Phong_Balls_Energy");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/Phong_Balls_Energy.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\Phong_Balls_Energy.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -652,7 +652,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Phong_Balls_White");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/Phong_Balls_White.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\Phong_Balls_White.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -717,7 +717,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Phong_Balls_Coeffs");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/Phong_Balls_Coeffs.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\Phong_Balls_Coeffs.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -884,7 +884,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.5));
       Set_Name ("Sheared Cubes");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/sheared_cubes.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\sheared_cubes.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -934,7 +934,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Dull_Sphere");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/dull_sphere.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\dull_sphere.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -993,7 +993,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Test Scene");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/balls_grid_TEST.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\balls_grid_TEST.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -1101,7 +1101,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.0, 0.0, 0.0));
       Set_Name ("Test Scene");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/CSG_TEST_Sphere.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\CSG_TEST_Sphere.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -1175,7 +1175,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("CSG Test Scene");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/CSG_TEST2.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\CSG_TEST2.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -1259,7 +1259,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Test Scene");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/random_balls_3x3_regular.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\random_balls_3x3_regular.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -1359,7 +1359,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Test Scene");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/cones_comb_6x6_regular.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\cones_comb_6x6_regular.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
 
@@ -1449,7 +1449,7 @@ package body Build_Functions is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Name ("Test Scene");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/redyellow_cones_comb_16x16_random_box.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\redyellow_cones_comb_16x16_random_box.ppm");
       Set_Camera (Cam_Ptr);
 
       --  Render the scene

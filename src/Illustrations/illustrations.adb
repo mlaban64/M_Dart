@@ -117,7 +117,7 @@ package body Illustrations is
       --  Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Background_Color (WHITE_RGB_Spec);
       Set_Name ("Backward Ray Tracing");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/camera_viewing_parameters.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\camera_viewing_parameters.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -343,7 +343,7 @@ package body Illustrations is
       Set_Background_Color (Construct_RGB_Spectrum (0.4, 0.4, 0.7));
 
       Set_Name ("Chess Board");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery_ii_chess_board.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery_ii_chess_board.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -568,7 +568,7 @@ package body Illustrations is
       Set_Background_Color (Construct_RGB_Spectrum (0.4, 0.4, 0.4));
 
       Set_Name ("Chess Board");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery_iii_chess_board.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery_iii_chess_board.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -794,7 +794,7 @@ package body Illustrations is
       Set_Background_Color (Construct_RGB_Spectrum (0.3, 0.4, 0.6));
 
       Set_Name ("Chess Board");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery_iii_chess_board.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery_iii_chess_board.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -868,7 +868,7 @@ package body Illustrations is
       --  Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Background_Color (WHITE_RGB_Spec);
       Set_Name ("Backward Ray Tracing");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/backward_ray_tracing.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\backward_ray_tracing.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -945,7 +945,7 @@ package body Illustrations is
       --  Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Background_Color (WHITE_RGB_Spec);
       Set_Name ("Forward Ray Tracing");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/forward_ray_tracing.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\forward_ray_tracing.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -1022,7 +1022,7 @@ package body Illustrations is
       --  Set_Background_Color (Construct_RGB_Spectrum (0.1, 0.1, 0.3));
       Set_Background_Color (WHITE_RGB_Spec);
       Set_Name ("Forward Ray Tracing Problem");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/forward_ray_tracing_problem.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\forward_ray_tracing_problem.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -1192,7 +1192,7 @@ package body Illustrations is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.2, 0.3, 1.0));
       Set_Name ("Gallery 1 M_Dart Box");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery_ii_baseline_scene1.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery_ii_baseline_scene1.ppm");
       Smp_Ptr := Construct_UnitSquare_Regular_Sampler (1, "My Sampler");
       Smp_Ptr.Initialize;
       Set_Camera (Cam_Ptr);
@@ -1365,7 +1365,7 @@ package body Illustrations is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.2, 0.3, 1.0));
       Set_Name ("Gallery 2 M_Dart Box");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery_iii_baseline_scene1.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery_iii_baseline_scene1.ppm");
       Smp_Ptr := Construct_UnitSquare_Regular_Sampler (9, "My Sampler");
       Smp_Ptr.Initialize;
       Set_Camera (Cam_Ptr);
@@ -1447,7 +1447,7 @@ package body Illustrations is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.2, 0.3, 1.0));
       Set_Name ("Gallery 2 Swirly Sphere");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery_ii_swirly_sphere.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery_ii_swirly_sphere.ppm");
       Set_Camera (Cam_Ptr);
       Smp_Ptr := Construct_UnitSquare_Random_Sampler (1, 0.2, "My Sampler");
       Smp_Ptr.Initialize;
@@ -1531,7 +1531,7 @@ package body Illustrations is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.0, 0.0, 1.0));
       Set_Name ("Gallery 3 Swirly Sphere");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery_iii_swirly_sphere.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery_iii_swirly_sphere.ppm");
       Set_Camera (Cam_Ptr);
       Smp_Ptr := Construct_UnitSquare_Regular_Sampler (1, "My Sampler");
       Smp_Ptr.Initialize;
@@ -1596,7 +1596,7 @@ package body Illustrations is
       Set_Light_List (Lt_List);
       Set_Background_Color (Construct_RGB_Spectrum (0.2, 0.3, 1.0));
       Set_Name ("Gallery 1 Nautilus");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery_ii_nautilus.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery_ii_nautilus.ppm");
       Smp_Ptr := Construct_UnitSquare_Regular_Sampler (1, "My Sampler");
       Smp_Ptr.Initialize;
       Set_Camera (Cam_Ptr);
@@ -1769,7 +1769,7 @@ package body Illustrations is
       Set_Background_Color (Construct_RGB_Spectrum (0.6, 0.6, 0.8));
 
       Set_Name ("Transparency Test");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/g3-t1-w0.000001-rec100.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\g3-t1-w0.000001-rec100.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);
@@ -1932,7 +1932,7 @@ package body Illustrations is
       Set_Background_Color (Construct_RGB_Spectrum (0.4, 0.4, 0.7));
 
       Set_Name ("Transparency Test");
-      Set_FileName ("/home/mlaban/Dev/M_Dart/Images/gallery-iii-transparency2.ppm");
+      Set_FileName ("D:\Dev\Ada\M_Dart\Images\gallery-iii-transparency2.ppm");
       Set_Camera (Cam_Ptr);
       Set_Pixel_Sampler (Cam_Ptr.all, Smp_Ptr);
       Set_Filter (Cam_Ptr.all, Construct_Box_Filter);

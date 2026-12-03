@@ -74,7 +74,7 @@ package body Core_Tests is
          end loop;
       end loop;
       Put (GfxLib_WaitForEvent);
-      Save_Image (To_Unbounded_String ("/home/mlaban/sine_wave.ppm"));
+      Save_Image (To_Unbounded_String ("D:\Dev\Ada\M_Dart\Images\sine_wave.ppm"));
       GfxLib_CloseWindow;
    end Sine_Wave_Pattern;
 
