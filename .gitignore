@@ -4,6 +4,10 @@
 # Ada Library Information
 *.ali
 
+# Build output
+/obj/
+/bin/
+
 # personal stuff
 Archive/**
 Book/**
