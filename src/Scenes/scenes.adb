@@ -2,13 +2,25 @@ with M_GraphiX;              use M_GraphiX;
 with Utilities;              use Utilities;
 with Tracers;                use Tracers;
 with Tone_Maps;              use Tone_Maps;
+with Bench_Plot;
 with Linear_Math;            use Linear_Math;
 with Ada.Text_IO;            use Ada.Text_IO;
+with Ada.Float_Text_IO;
+with Ada.Real_Time;          use Ada.Real_Time;
 with Small_Float_Functions;  use Small_Float_Functions;
 with Normal_Float_Functions; use Normal_Float_Functions;
 with Large_Float_Functions;  use Large_Float_Functions;
 
 package body Scenes is
+
+   Bench_Mode : Boolean := False;
+
+   procedure Set_Benchmark_Mode (Enabled : Boolean) is
+   begin
+      Bench_Mode := Enabled;
+   end Set_Benchmark_Mode;
+
+   function Benchmark_Mode return Boolean is (Bench_Mode);
 
    -------------
    --  ADT Scene
@@ -131,6 +143,18 @@ package body Scenes is
       Prim_Ray     : Ray;
       Ext_Rad      : RGB_Spectrum;
       Cam_Ptr      : Camera_Ptr;
+      T_Open_Start, T_Open_End     : Time;
+      T_Render_Start, T_Render_End : Time;
+      T_Tone_Start, T_Tone_End     : Time;
+      T_Close_Start, T_Close_End   : Time;
+
+      procedure Put_Bench (Name : String; D : Duration) is
+         Ms : constant Float := Float (D) * 1000.0;
+      begin
+         Put ("BENCH " & Name & "_ms=");
+         Ada.Float_Text_IO.Put (Ms, Fore => 1, Aft => 2, Exp => 0);
+         New_Line;
+      end Put_Bench;
    begin
       --  Initialize
       Cam_Ptr := The_World.Cam_Ptr;
@@ -138,8 +162,11 @@ package body Scenes is
       Y_Res   := Cam_Ptr.Get_Y_Res;
 
       --  Open the screen & image
+      T_Open_Start := Clock;
       Open_Image_Window (X_Res, Y_Res, True, Get_Name);
       Create_Tone_Map (X_Res, Y_Res);
+      T_Open_End := Clock;
+
       Opening_Message;
 
       --  Print some scene rendering information
@@ -152,6 +179,7 @@ package body Scenes is
       Trace_Init_Ray (Prim_Ray);
 
       --  For each pixel, sample it and color it
+      T_Render_Start := Clock;
       for Y in 0 .. (Y_Res - 1) loop
          for X in 0 .. (X_Res - 1) loop
 
@@ -162,11 +190,12 @@ package body Scenes is
             --  Regenerate samples for the next pixel; must be done smarter !!!
             Cam_Ptr.all.Get_Pixel_Sampler.Initialize;
             --  Convert the radiance into a screen color
-            Set_Pixel_With_Buffer_Radiance (X, Y, Float (Get_R (Ext_Rad)), Float (Get_G (Ext_Rad)), Float (Get_B (Ext_Rad)));
+            Bench_Plot.Plot_Radiance (X, Y, Float (Get_R (Ext_Rad)), Float (Get_G (Ext_Rad)), Float (Get_B (Ext_Rad)));
             --  Set the pixel in the tone map
             Set_Pixel (X, Y, Ext_Rad);
 
          end loop;
+         Bench_Plot.Row_Done (Y);
          --  Check if a 'q' key was clicked during the rendering. If so, exit
          if GfxLib_CheckEvent_Waiting > 0 then
             if GfxLib_WaitForEvent = 'q' then
@@ -175,21 +204,47 @@ package body Scenes is
          end if;
 
       end loop;
+      Bench_Plot.Image_Done;
+      T_Render_End := Clock;
 
       --  Tone Mapping, close screen and save image
       Closing_Message;
 
-      Put_Line ("Press any key to start the Tone Mapping process");
-      Put (GfxLib_WaitForEvent);
+      if Bench_Mode then
+         Put_Bench ("open", To_Duration (T_Open_End - T_Open_Start));
+         Put_Bench ("render", To_Duration (T_Render_End - T_Render_Start));
+         Put ("BENCH render_presents=" & Bench_Plot.Present_Count'Image);
+         New_Line;
+      else
+         Put_Line ("Press any key to start the Tone Mapping process");
+         Put (GfxLib_WaitForEvent);
+      end if;
 
+      T_Tone_Start := Clock;
+      Bench_Plot.Reset_Presents;
       Map_Tones_To_Image_Linear;
       -- Map_Tones_To_Image_Reinhard;
       -- Map_Tones_To_Image_Reinhard_Extended;
-      Put_Line ("Press any key to save the image and quit");
-      Put (GfxLib_WaitForEvent);
-      Save_Image (Get_FileName);
-      Put_Line ("Image saved to " & To_String (Get_FileName));
+      T_Tone_End := Clock;
+
+      if not Bench_Mode then
+         Put_Line ("Press any key to save the image and quit");
+         Put (GfxLib_WaitForEvent);
+         Save_Image (Get_FileName);
+         Put_Line ("Image saved to " & To_String (Get_FileName));
+      end if;
+
+      T_Close_Start := Clock;
       GfxLib_CloseWindow;
+      T_Close_End := Clock;
+
+      if Bench_Mode then
+         Put_Bench ("tonemap", To_Duration (T_Tone_End - T_Tone_Start));
+         Put ("BENCH tonemap_presents=" & Bench_Plot.Present_Count'Image);
+         New_Line;
+         Put_Bench ("close", To_Duration (T_Close_End - T_Close_Start));
+         Put_Bench ("total", To_Duration (T_Close_End - T_Open_Start));
+      end if;
 
    end Render_Scene;
 

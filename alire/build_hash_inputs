@@ -1,0 +1,4 @@
+external:LIBRARY_TYPE=default
+external:M_DART_LIBRARY_TYPE=default
+profile:m_dart=RELEASE
+switches:m_dart=-O3,-flto,-fno-math-errno,-gnatW8,-gnatn,-march=native

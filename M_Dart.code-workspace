@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"name": "src",
+			"path": "../M_GraphiX/src"
+		}
+	],
+	"settings": {
+		"ada.projectFile": "m_dart.gpr",
+		"sarif-viewer.connectToGithubCodeScanning": "off"
+	}
+}

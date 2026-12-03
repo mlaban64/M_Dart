@@ -1,10 +1,38 @@
+with Ada.Command_Line;
+with Ada.Text_IO;
+with Bench_Plot;
 with Build_Functions; use Build_Functions;
 with Illustrations;   use Illustrations;
 with Core_Tests;      use Core_Tests;
+with Scenes;          use Scenes;
 
 procedure M_Dart is
 
+   procedure Parse_Arguments is
+      S : Bench_Plot.Strategy_Kind;
+   begin
+      for I in 1 .. Ada.Command_Line.Argument_Count loop
+         if Ada.Command_Line.Argument (I) = "--bench" then
+            Set_Benchmark_Mode (True);
+         elsif Ada.Command_Line.Argument (I) = "--strategy"
+           and then I < Ada.Command_Line.Argument_Count
+         then
+            if Bench_Plot.Parse_Strategy
+                 (Ada.Command_Line.Argument (I + 1), S)
+            then
+               Bench_Plot.Set_Strategy (S);
+            else
+               Ada.Text_IO.Put_Line
+                 ("Unknown strategy: " & Ada.Command_Line.Argument (I + 1));
+               Ada.Command_Line.Set_Exit_Status (Ada.Command_Line.Failure);
+            end if;
+         end if;
+      end loop;
+   end Parse_Arguments;
+
 begin
+   Parse_Arguments;
+
    -- Core_Type_Facts;
    -- Different_Phong_Spheres1;
    -- Different_Phong_Spheres2;

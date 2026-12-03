@@ -2,9 +2,9 @@
 b__m_dart.o
 [PROJECT FILES]
 /home/mlaban/Dev/M_Dart/m_dart.gpr
-20231130090855 89109c4a5a562791d33f4bace8de54ce
+20231130090855 9292b3936bb0150075dbabadec398680
 /home/mlaban/Dev/M_GraphiX/m_graphix.gpr
-20231130090350 677b21cdaa671c65fe86a6dbb1f922c5
+20231130090350 7f8922fcc2d5e3f481f06fb7c2e25ba1
 [BOUND OBJECT FILES]
 /home/mlaban/Dev/M_Dart/obj/core_types.o
 /home/mlaban/Dev/M_Dart/obj/large_float_functions.o
@@ -50,11 +50,12 @@ b__m_dart.ali
 -L/home/mlaban/Dev/M_Dart/obj/
 -L/home/mlaban/Dev/M_Dart/obj/
 -L/home/mlaban/Dev/M_GraphiX/lib/
--L/usr/lib/gcc/x86_64-linux-gnu/10/adalib/
+-L/usr/lib/gcc/x86_64-linux-gnu/11/adalib/
 -shared
 -shared-libgcc
--lgnat-10
+-lgnat-11
+-lm
 -ldl
 [RUN PATH OPTION]
-/usr/lib/gcc/x86_64-linux-gnu/10/adalib/
+/usr/lib/gcc/x86_64-linux-gnu/11/adalib/
 /usr/lib

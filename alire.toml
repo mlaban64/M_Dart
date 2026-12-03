@@ -1,0 +1,16 @@
+name = "m_dart"
+description = "Marinko Laban's Ray Tracer"
+version = "0.1.0-dev"
+
+authors = ["Marinko Laban"]
+maintainers = ["Marinko Laban <mlaban@xs4all.nl>"]
+maintainers-logins = ["mlaban64"]
+licenses = "GPL-3.0-or-later"
+website = ""
+tags = []
+
+executables = ["m_dart"]
+
+[build-switches]
+release.optimization = ["-O3", "-gnatn", "-flto", "-march=native", "-fno-math-errno"]
+development.optimization = ["-O"]

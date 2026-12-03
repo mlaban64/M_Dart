@@ -105,6 +105,12 @@ package Scenes is
    --<description>Renders The_World</description>
    --<exception>None at this moment</exception>
 
+   procedure Set_Benchmark_Mode (Enabled : Boolean);
+   --<summary>Enables non-interactive benchmark output</summary>
+
+   function Benchmark_Mode return Boolean;
+   --<summary>Returns True when the benchmark mode is enabled</summary>
+
    function Get_Recursion_Level return Natural;
    --<summary>Returns the current Recursion_Level value for The_World</summary>
    --<description>Returns the current Recursion_Level value for The_World</description>
@@ -168,7 +174,7 @@ private
       --  Background color of the scene
       Alarm_Color : RGB_Spectrum := RED_RGB_Spec;
       --  Alarm color of the scene, to be used to flag something is rendered wrongly
-      FileName : Unbounded_String := To_Unbounded_String ("/home/mlaban/scene.ppm");
+      FileName : Unbounded_String := To_Unbounded_String ("D:\Dev\Ada\M_Dart\Images\scene.ppm");
       --  Path to store the rendered image in
       Name : Unbounded_String := To_Unbounded_String ("The World");
       --  Scene Name

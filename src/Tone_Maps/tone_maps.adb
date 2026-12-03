@@ -1,6 +1,7 @@
 with M_GraphiX;           use M_GraphiX;
 with Utilities;           use Utilities;
 with Spectra;             use Spectra;
+with Bench_Plot;
 with Ada.Text_IO;         use Ada.Text_IO;
 with Ada.Integer_Text_IO; use Ada.Integer_Text_IO;
 
@@ -153,9 +154,11 @@ package body Tone_Maps is
             RGB := Convert_XYZ_Spectrum (XYZ);
             RGB := Gamma_Correct (RGB, GAMMA_CORRECTION);
             Col := Convert_RGB_Spectrum (RGB);
-            Set_Pixel_With_Buffer (X, Y, Get_R (Col), Get_G (Col), Get_B (Col));
+            Bench_Plot.Plot_Color (X, Y, Get_R (Col), Get_G (Col), Get_B (Col));
          end loop;
+         Bench_Plot.Row_Done (Y);
       end loop;
+      Bench_Plot.Image_Done;
 
       Put_Line ("DONE Computing Linear Tone Mapping");
       New_Line;
@@ -211,9 +214,11 @@ package body Tone_Maps is
             RGB := Convert_XYZ_Spectrum (XYZ);
             RGB := Gamma_Correct (RGB, GAMMA_CORRECTION);
             Col := Convert_RGB_Spectrum (RGB);
-            Set_Pixel_With_Buffer (X, Y, Get_R (Col), Get_G (Col), Get_B (Col));
+            Bench_Plot.Plot_Color (X, Y, Get_R (Col), Get_G (Col), Get_B (Col));
          end loop;
+         Bench_Plot.Row_Done (Y);
       end loop;
+      Bench_Plot.Image_Done;
 
       Put_Line ("DONE Computing Reinhard Tone Mapping");
       New_Line;
@@ -269,9 +274,11 @@ package body Tone_Maps is
             RGB := Convert_XYZ_Spectrum (XYZ);
             RGB := Gamma_Correct (RGB, GAMMA_CORRECTION);
             Col := Convert_RGB_Spectrum (RGB);
-            Set_Pixel_With_Buffer (X, Y, Get_R (Col), Get_G (Col), Get_B (Col));
+            Bench_Plot.Plot_Color (X, Y, Get_R (Col), Get_G (Col), Get_B (Col));
          end loop;
+         Bench_Plot.Row_Done (Y);
       end loop;
+      Bench_Plot.Image_Done;
 
       Put_Line ("DONE Computing Reinhard Extended Tone Mapping");
       New_Line;
