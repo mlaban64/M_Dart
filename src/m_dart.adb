@@ -38,7 +38,7 @@ begin
    -- Different_Phong_Spheres2;
    -- Different_Phong_Spheres3;
    -- Different_Phong_Spheres4;
-   Unclipped_Spheres;
+   -- Unclipped_Spheres;
    -- CSG_Test;
    -- CSG_Test2;
    -- Transparency_Test2;
@@ -60,7 +60,7 @@ begin
    -- Gallery_II_Swirly_Spheres;
    -- Gallery_III_Swirly_Spheres;
    -- Gallery_III_Transparency1;
-   -- Gallery_III_Transparency2;
+   Gallery_III_Transparency2;
    -- Triangle_Test;
    -- Triangle_Test2;
 
